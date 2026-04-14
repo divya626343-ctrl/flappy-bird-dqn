@@ -1,0 +1,11 @@
+flappybirdv0:
+ evn_id: "FlappyBird-v0"
+ epsilon_intial : 1
+ epsilon_final : 0.05
+ epsilon_decay: 0.9995
+ gamma: 0.99
+ alpha: 0.001
+ replay_memory_size: 100000
+ batch_size: 32
+ network_update_freq: 10
+ reward_threshold: 10000
