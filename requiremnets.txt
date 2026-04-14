@@ -1,0 +1,4 @@
+torch>=2.0
+gymnasium>=0.29
+flappy-bird-gymnasium
+PyYAML>=6.0
