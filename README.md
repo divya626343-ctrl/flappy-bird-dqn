@@ -16,6 +16,8 @@ This project implements a Deep Q-Network (DQN) to train an agent to play Flappy 
 * Model saving and performance logging
 
 ---
+#Requirement
+Python 3.10 or 3.11 (>3.9, <3.12)
 
 ## Project Structure
 
@@ -46,7 +48,11 @@ cd flappy-bird-dqn
 
 Install dependencies:
 
+
+
 ```
+create a virtual environment
+python -m venv venv
 pip install -r requirements.txt
 ```
 
